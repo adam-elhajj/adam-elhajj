@@ -1,28 +1,25 @@
-# Hi, I'm Adam El Hajj
+# Adam El Hajj
 
-**Electrical & Computer Engineering Co-op @ University of Windsor (Class of 2029).** I build embedded systems, autonomous robots, and power electronics.
+**Electrical Engineering Co-op @ University of Windsor (Class of 2029)** — control systems and embedded systems. I build the software that keeps autonomous machines safe: closed-loop control, real-time safety logic, and the hardware it runs on.
 
-## 🔧 What I'm working on
-- **AI/ML Engineer** @ MobiBot Technologies - autonomous wheelchair navigation
-- **Research Assistant** @ UWindsor Autonomous Intelligent Robotics Center (AIRC) - embedded systems
-- **Co-Founder & VP** @ Lancer Autonomous Robotics Club - grew 0 → 84 members, 5 subteams
-- **Electrical Hardware Designer** @ UWindsor Rover Team
+Portfolio: [adam-elhajj.github.io](https://adam-elhajj.github.io/) · [LinkedIn](https://www.linkedin.com/in/adam-elhajj) · elhajj6@uwindsor.ca
 
-## 🛠️ Technical skills
-`C++` `Python` `C` `MATLAB` `ROS 2` `FreeRTOS` `Altium Designer` `KiCad` `LTspice` `Gazebo` `ESP32` `Arduino` `LiDAR` `PCB Design` `Power Electronics` `Git` `CAN 2.0` `CAN bus` `JavaScript`
+**Targeting:** Summer 2027 co-op in control systems, embedded firmware, or robotics — Windsor-Essex or remote.
 
-## 📌 Featured projects
-- [Autonomous VCU/BMS Sim](https://github.com/adam-elhajj/autonomous-vcu-bms-sim) - Autonomous EV safety simulator in the browser: pure-pursuit steering, Thevenin battery model, 50 Hz VCU/BMS safety machine with watchdog and fault latching, 56/56 tests. [Live demo](https://adam-elhajj.github.io/autonomous-vcu-bms-sim/)
-- [Turbo Avenger](https://github.com/adam-elhajj/Turbo-Avenger-Mechatronic-System) - Autonomous mechatronic payload delivery; measured ±5 cm accuracy at 3 m
-- [MIC5317 LDO Regulator](https://github.com/adam-elhajj/MIC5317-LDO-Regulator-Design) - 2-layer Altium PCB, zero DRC violations
-- [Buck Converter](https://github.com/adam-elhajj/buck-converter-ltspice) - 12V→5V LTspice design, 94.15% simulated efficiency, 3.78 mV ripple
-- [GridPulse](https://github.com/adam-elhajj/gridpulse) - Autonomous EV charger monitoring & fault mitigation
-- [EV Telemetry Monitor](https://github.com/adam-elhajj/ev-telemetry-monitor) - Python pipeline, 27 tests, 94% coverage
-- [Engineering Graphics](https://github.com/adam-elhajj/Engineering-Graphics-Portfolio) - Technical drafting portfolio; AutoCAD, ANSI/ISO standards, GD&T
-- [Elastic Propulsion Vehicle](https://github.com/adam-elhajj/Constrained-Elastic-Propulsion-Vehicle) - 9.0+ ft range from a 5×5×5 in envelope
-- [3-Node CAN 2.0 Simulation](https://github.com/adam-elhajj/3-node-can-simulation) - 3-node CAN 2.0 simulation at 500 kbps, bitwise arbitration demo and bus-load measurement, in the browser and with python-can.
+## What I'm working on
+- **AI/ML Engineer @ MobiBot Technologies** — dynamic obstacle detection and intention prediction for an autonomous wheelchair (ROS 2, LiDAR)
+- **Research Assistant @ AIRC** (UWindsor Autonomous Intelligent Robotics Center) — autonomous wheelchair platform
+- **Co-Founder & VP @ Lancer Autonomous Robotics Club** — 84 members, 5 subteams, humanoid competition (CHRC 2027) and UAV (AEAC) programs
 
-## 🎯 Currently
-Seeking a **Summer 2027 Electrical Engineering co-op** in the Windsor, Ontario area.
+## Stack
+- **Control:** pure-pursuit path tracking, PID, state machines with hysteresis, watchdog/fault-latch safety logic, MATLAB
+- **Embedded:** C/C++, Python, ESP32, CAN 2.0, LiDAR, ROS 2, Gazebo
+- **Hardware:** Altium Designer, KiCad, LTspice, PCB design and bring-up, power electronics
 
-📬 [LinkedIn](https://www.linkedin.com/in/adam-elhajj) · elhajj6@uwindsor.ca
+## Featured projects
+- [Autonomous VCU/BMS Sim](https://github.com/adam-elhajj/autonomous-vcu-bms-sim) — EV safety simulator in the browser: pure-pursuit steering, Thevenin battery model, 50 Hz VCU/BMS safety machine with watchdog and fault latching, 56/56 tests. [Live demo](https://adam-elhajj.github.io/autonomous-vcu-bms-sim/)
+- [3-Node CAN 2.0 Simulation](https://github.com/adam-elhajj/3-node-can-simulation) — bitwise arbitration demo and bus-load measurement at 500 kbps, browser + python-can
+- [GridPulse](https://github.com/adam-elhajj/gridpulse) — EV charger telemetry monitoring and fault mitigation
+- [EV Telemetry Monitor](https://github.com/adam-elhajj/ev-telemetry-monitor) — Python telemetry pipeline, 27 tests, 94% coverage, Docker + CI
+- [Buck Converter](https://github.com/adam-elhajj/buck-converter-ltspice) — 12V→5V LTspice design, 94.15% simulated efficiency, 3.78 mV ripple
+- [MIC5317 LDO Regulator](https://github.com/adam-elhajj/MIC5317-LDO-Regulator-Design) — 2-layer Altium PCB, zero DRC violations
