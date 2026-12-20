@@ -12,7 +12,7 @@
 `C++` `Python` `C` `MATLAB` `ROS 2` `FreeRTOS` `Altium Designer` `KiCad` `LTspice` `Gazebo` `ESP32` `Arduino` `LiDAR` `PCB Design` `Power Electronics` `Git` `CAN 2.0` `CAN bus` `JavaScript`
 
 ## 📌 Featured projects
-- [autonomous-vcu-bms-sim](https://github.com/adam-elhajj/autonomous-vcu-bms-sim) - Autonomous EV safety simulator in the browser: pure-pursuit steering, Thevenin battery model, 50 Hz VCU/BMS safety machine with watchdog and fault latching, 56/56 tests. [Live demo](https://adam-elhajj.github.io/autonomous-vcu-bms-sim/)
+- [Autonomous VCU/BMS Sim](https://github.com/adam-elhajj/autonomous-vcu-bms-sim) - Autonomous EV safety simulator in the browser: pure-pursuit steering, Thevenin battery model, 50 Hz VCU/BMS safety machine with watchdog and fault latching, 56/56 tests. [Live demo](https://adam-elhajj.github.io/autonomous-vcu-bms-sim/)
 - [Turbo Avenger](https://github.com/adam-elhajj/Turbo-Avenger-Mechatronic-System) - Autonomous mechatronic payload delivery; measured ±5 cm accuracy at 3 m
 - [MIC5317 LDO Regulator](https://github.com/adam-elhajj/MIC5317-LDO-Regulator-Design) - 2-layer Altium PCB, zero DRC violations
 - [Buck Converter](https://github.com/adam-elhajj/buck-converter-ltspice) - 12V→5V LTspice design, 94.15% simulated efficiency, 3.78 mV ripple
