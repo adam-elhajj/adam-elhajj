@@ -7,7 +7,7 @@ Portfolio: [adam-elhajj.github.io](https://adam-elhajj.github.io/) · [LinkedIn]
 **Targeting:** Summer 2027 co-op in control systems, embedded firmware, or robotics — Windsor-Essex or remote.
 
 ## What I'm working on
-- **AI/ML Engineer @ MobiBot Technologies** — dynamic obstacle detection and intention prediction for an autonomous wheelchair (ROS 2, LiDAR)
+- **Robotics Engineer @ MobiBot Technologies** — dynamic obstacle detection and intention prediction for an autonomous wheelchair (ROS 2, LiDAR)
 - **Research Assistant @ AIRC** (UWindsor Autonomous Intelligent Robotics Center) — autonomous wheelchair platform
 - **Co-Founder & VP @ Lancer Autonomous Robotics Club** — 84 members, 5 subteams, humanoid competition (CHRC 2027) and UAV (AEAC) programs
 
