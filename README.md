@@ -13,19 +13,40 @@
   <img alt="Summer 2027 co-op, May to August" src="https://img.shields.io/badge/CO--OP-SUMMER%202027%20MAY--AUG-1D4ED8?style=flat-square">
 </p>
 
-**Available Summer 2027 (May to August, four months)** for electrical, embedded systems, controls and automation, robotics or autonomous systems co-op roles in **Windsor-Essex, or remote based in Windsor**. Contact: [elhajj6@uwindsor.ca](mailto:elhajj6@uwindsor.ca) · [LinkedIn](https://www.linkedin.com/in/adam-elhajj) · [Portfolio](https://adam-elhajj.github.io/)
+**Available Summer 2027 (May to August, four months)** for electrical, embedded systems, controls and automation, robotics or autonomous systems co-op roles in **Windsor-Essex, or remote based in Windsor**.
+
+- **Portfolio:** [adam-elhajj.github.io](https://adam-elhajj.github.io/)
+- **LinkedIn:** [linkedin.com/in/adam-elhajj](https://www.linkedin.com/in/adam-elhajj)
+- **Email:** [elhajj6@uwindsor.ca](mailto:elhajj6@uwindsor.ca)
 
 ## Selected engineering benchmarks
 
-| System | Measured evidence | Validation boundary |
-|---|---|---|
-| **Autonomous wheelchair** (MobiBot / AIRC, private code) | 3-second pedestrian forecast error cut **20% to 0.540 m** vs constant velocity; **95 automated tests** passing; LiDAR at **0.73 m**; waypoint navigation in a mapped **38 m x 25 m** space | Simulation (ROS 2 / Gazebo). Not a seated-passenger or road result |
-| **Pedestrian trajectory forecasting** | Social LSTM reproduction, leave-one-scene-out, **25,815** ETH/UCY test trajectories, 5 scenes; deterministic ADE **0.578 m**; **33.5 ms p50** CPU inference, 10 pedestrians | Offline dataset evaluation. Not deployed on a chair, not proof of collision avoidance |
-| **EV VCU / BMS simulator** | Deterministic **50 Hz** loop, **6-state** safety machine, first-order Thevenin battery model, **56/56 tests**, watchdog trip at **520 ms** against a 500 ms threshold | Browser software simulation and automated tests. Not HIL, not certified, does not control a car |
-| **CAN 2.0 simulation** | **500 kbps**, 3 nodes, arbitration `0x100` beats `0x180` at bit 7 and flips when IDs swap; **594 frames in 10 s**, **0.75%** bus load on python-can | Virtual bus plus browser bit-level demo. Not physical CAN hardware |
-| **EV telemetry monitor** | IEC 61851 fault thresholds, **200 readings in 1.13 s**, **27 tests**, **94% coverage**, 80% CI coverage gate | Software pipeline on simulated telemetry |
-| **Turbo Avenger** (team project) | **±5 cm at 3 m**, **3/3** autonomous deliveries, **$328** budget, dual Arduino + ESP32 control | Physical prototype, team result |
-| **Power design** | MIC5317 **5 V to 3.3 V** LDO, 2-layer Altium PCB, ERC/DRC clean; buck converter **3.78 mV peak-to-peak** simulated ripple at 100 kHz | LDO is designed, **not fabricated**. Buck numbers are LTspice simulation |
+**Autonomous wheelchair** (MobiBot / AIRC, private code)
+3-second forecast error cut **20% to 0.540 m** vs constant velocity. **95 tests** passing. LiDAR at **0.73 m**, mapped **38 m x 25 m** space.
+*Boundary: simulation. Not a seated-passenger or road result.*
+
+**Pedestrian forecasting** (Social LSTM)
+**25,815** ETH/UCY trajectories, 5 scenes. ADE **0.578 m**. **33.5 ms p50** CPU, 10 pedestrians.
+*Boundary: offline dataset. Not deployed, not proof of collision avoidance.*
+
+**EV VCU / BMS simulator**
+**50 Hz** loop, **6-state** safety machine, Thevenin battery model, **56/56 tests**, watchdog trip **520 ms** vs 500 ms threshold.
+*Boundary: browser simulation. Not HIL, not certified.*
+
+**CAN 2.0 simulation**
+**500 kbps**, 3 nodes, `0x100` beats `0x180` at bit 7, **594 frames in 10 s**, **0.75%** bus load.
+*Boundary: virtual bus. Not physical CAN hardware.*
+
+**EV telemetry monitor**
+IEC 61851 thresholds, **200 readings in 1.13 s**, **27 tests**, **94% coverage**.
+*Boundary: software pipeline, simulated telemetry.*
+
+**Turbo Avenger** (team, physical)
+**±5 cm at 3 m**, **3/3 deliveries**, **$328** budget, dual Arduino + ESP32.
+
+**Power design**
+MIC5317 **5 V to 3.3 V** LDO, 2-layer Altium PCB, ERC/DRC clean. Buck ripple **3.78 mV peak-to-peak** at 100 kHz.
+*Boundary: LDO not fabricated. Buck is LTspice simulation.*
 
 > Two numbers that look alike are not the same metric: **0.540 m** is a 3-second forecast error from the wheelchair simulation. **0.578 m ADE** is a 4.8-second average displacement error on ETH/UCY data. They are reported separately on purpose.
 
@@ -36,9 +57,9 @@
 **What I work on:** ROS 2 Humble autonomy at MobiBot Technologies and UWindsor AIRC. Camera and 2D LiDAR perception, clustering and tracking at the chair's real 0.73 m sensor height, Nav2 waypoint navigation, and a reduce-only speed governor above an independent LiDAR stop layer. Edge compute is Jetson Orin Nano / Raspberry Pi 5 class, with ESP32 and FreeRTOS on the embedded safety interface. Source code for this platform is private research code, so the public, inspectable half of the prediction work is the Social LSTM reproduction below.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adam-elhajj/social-lstm-pedestrian-prediction/main/assets/hero.png" alt="Social LSTM forecast compared with ground truth on a real ETH pedestrian trajectory" width="82%">
+  <img src="https://raw.githubusercontent.com/adam-elhajj/social-lstm-pedestrian-prediction/main/assets/hero.png" alt="Social LSTM forecast compared with ground truth on a real ETH pedestrian trajectory" width="100%">
 </p>
-<p align="center"><sub>Real ETH trajectory, offline dataset evaluation. This is the public reproduction, not wheelchair footage. Full repo: <a href="https://github.com/adam-elhajj/social-lstm-pedestrian-prediction">social-lstm-pedestrian-prediction</a></sub></p>
+Real ETH trajectory, offline dataset evaluation. This is the public reproduction, not wheelchair footage. Full repo: <a href="https://github.com/adam-elhajj/social-lstm-pedestrian-prediction">social-lstm-pedestrian-prediction</a>
 
 **Evidence, with the uncomfortable parts kept in:**
 
@@ -55,9 +76,9 @@
 **Problem:** exercise supervisory vehicle control and battery behaviour under obstacle, cross-traffic and fault conditions, with deterministic logic a reviewer can run.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adam-elhajj/autonomous-vcu-bms-sim/main/assets/still-cruise.png" alt="VCU BMS simulator screenshot: top-down driving view with live speed, battery voltage, current and tracking error graphs" width="82%">
+  <img src="https://raw.githubusercontent.com/adam-elhajj/autonomous-vcu-bms-sim/main/assets/still-cruise.png" alt="VCU BMS simulator screenshot: top-down driving view with live speed, battery voltage, current and tracking error graphs" width="100%">
 </p>
-<p align="center"><sub>Actual simulator screenshot. Live demo: <a href="https://adam-elhajj.github.io/autonomous-vcu-bms-sim/">adam-elhajj.github.io/autonomous-vcu-bms-sim</a> · Code: <a href="https://github.com/adam-elhajj/autonomous-vcu-bms-sim">autonomous-vcu-bms-sim</a></sub></p>
+Actual simulator screenshot. Live demo: <a href="https://adam-elhajj.github.io/autonomous-vcu-bms-sim/">adam-elhajj.github.io/autonomous-vcu-bms-sim</a> · Code: <a href="https://github.com/adam-elhajj/autonomous-vcu-bms-sim">autonomous-vcu-bms-sim</a>
 
 - Pure-pursuit steering with predictive yielding. In a 90-second harness run the closest approach was **6.98 m** to a stopped obstacle and **4.97 m** to crossing traffic, against a 4.4 m car length.
 - First-order Thevenin battery model: open-circuit voltage by state of charge, series resistance, and an RC polarization branch, so voltage sags under load and recovers in two steps.
@@ -89,41 +110,59 @@ flowchart LR
 
 ## Public repositories
 
-Every link below was checked against the live repository. Simulation, dataset and physical results are labelled as what they are.
+Every link was checked against the live repository. Results are labelled simulation, dataset or physical.
 
-| Repository | What it demonstrates | Stack |
-|---|---|---|
-| [autonomous-vcu-bms-sim](https://github.com/adam-elhajj/autonomous-vcu-bms-sim) · [live demo](https://adam-elhajj.github.io/autonomous-vcu-bms-sim/) | 50 Hz VCU/BMS safety machine, Thevenin battery model, watchdog and fault latching, **56/56 tests** (simulation) | JavaScript, Node tests, CI |
-| [social-lstm-pedestrian-prediction](https://github.com/adam-elhajj/social-lstm-pedestrian-prediction) | Social LSTM reproduction, ETH/UCY leave-one-scene-out, **0.578 m ADE**, n = 25,815, ablations and failure cases (dataset) | Python, PyTorch, pytest, CI |
-| [3-node-can-simulation](https://github.com/adam-elhajj/3-node-can-simulation) | CAN 2.0 arbitration and bus load at **500 kbps**, **594 frames / 10 s**, **0.75% load** (virtual bus) | Python, python-can, browser lab |
-| [ev-telemetry-monitor](https://github.com/adam-elhajj/ev-telemetry-monitor) | IEC 61851 EVSE fault pipeline, **200 readings in 1.13 s**, **27 tests**, **94% coverage** | Python, SQLite, Docker, GitHub Actions |
-| [gridpulse](https://github.com/adam-elhajj/gridpulse) | EV charger telemetry monitoring and fault mitigation prototype. No measured results on record, stated in its README | Python, TinyDB, Streamlit |
-| [buck-converter-ltspice](https://github.com/adam-elhajj/buck-converter-ltspice) | 12 V to 5 V buck at 100 kHz, **3.78 mV peak-to-peak** ripple, CCM waveforms (LTspice simulation) | LTspice |
-| [MIC5317-LDO-Regulator-Design](https://github.com/adam-elhajj/MIC5317-LDO-Regulator-Design) | 5 V to 3.3 V LDO, 2-layer PCB, solid ground plane, via stitching, ERC/DRC clean, Gerber X2 exported. **Not fabricated** | Altium Designer |
-| [Turbo-Avenger-Mechatronic-System](https://github.com/adam-elhajj/Turbo-Avenger-Mechatronic-System) | Team mechatronic delivery system, dual Arduino + ESP32, **±5 cm at 3 m**, **3/3 deliveries**, $328 (physical) | C++, Arduino, ESP32, CAD |
+**[autonomous-vcu-bms-sim](https://github.com/adam-elhajj/autonomous-vcu-bms-sim)** · [Live demo](https://adam-elhajj.github.io/autonomous-vcu-bms-sim/)
+50 Hz safety machine, Thevenin model, watchdog, fault latching, **56/56 tests**. Simulation. JavaScript, CI.
 
-Portfolio with case studies: [adam-elhajj.github.io](https://adam-elhajj.github.io/)
+**[social-lstm-pedestrian-prediction](https://github.com/adam-elhajj/social-lstm-pedestrian-prediction)**
+ETH/UCY leave-one-scene-out, **0.578 m ADE**, n = 25,815, ablations, failure cases. Dataset. Python, PyTorch.
+
+**[3-node-can-simulation](https://github.com/adam-elhajj/3-node-can-simulation)**
+CAN arbitration and bus load, **500 kbps**, **594 frames / 10 s**, **0.75% load**. Virtual bus. Python, python-can.
+
+**[ev-telemetry-monitor](https://github.com/adam-elhajj/ev-telemetry-monitor)**
+IEC 61851 fault pipeline, **200 readings in 1.13 s**, **27 tests**, **94% coverage**. Python, SQLite, Docker.
+
+**[gridpulse](https://github.com/adam-elhajj/gridpulse)**
+EV charger monitoring prototype. No measured results on record, stated in its README. Python, Streamlit.
+
+**[buck-converter-ltspice](https://github.com/adam-elhajj/buck-converter-ltspice)**
+12 V to 5 V buck, 100 kHz, **3.78 mV peak-to-peak** ripple. LTspice simulation.
+
+**[MIC5317-LDO-Regulator-Design](https://github.com/adam-elhajj/MIC5317-LDO-Regulator-Design)**
+5 V to 3.3 V LDO, 2-layer PCB, ERC/DRC clean, Gerber X2. **Not fabricated.** Altium.
+
+**[Turbo-Avenger-Mechatronic-System](https://github.com/adam-elhajj/Turbo-Avenger-Mechatronic-System)**
+Team delivery system, **±5 cm at 3 m**, **3/3 deliveries**, $328. Physical. C++, Arduino, ESP32.
+
+**Portfolio:** [adam-elhajj.github.io](https://adam-elhajj.github.io/)
 
 ## Industry, research and physical hardware
 
-Some source is private or the work is hardware-bound. I can walk through architecture, design decisions and shareable evidence in an interview.
+Some source is private or hardware-bound. I can walk through architecture and shareable evidence in an interview.
 
-| Role | Contribution | Tools |
-|---|---|---|
-| **Robotics Engineer, MobiBot Technologies** (Sep 2026 to present) | ROS 2 wheelchair autonomy: LiDAR and camera perception, obstacle tracking, intention prediction, reduce-only governor, test documentation. 20% lower 3-second forecast error and 95 tests in simulation | ROS 2, C++, Python, ESP32 |
-| **Research Assistant, UWindsor AIRC** | Autonomous wheelchair platform on the VEVOR chassis with Jetson Orin Nano and Raspberry Pi 5: localization, obstacle avoidance, embedded control, Gazebo testing before physical-chair tests | ROS 2 Humble, Gazebo, Nav2 |
-| **Electrical Hardware Designer, UWindsor Rover Team** | Rover power and PCB work, **20+ worst-case LTspice simulations** checked against mechanical constraints, soldering workshops | Altium, KiCad, LTspice |
-| **Co-Founder and VP, Lancer Autonomous Robotics Club** | Grew LARC to **84 members across 5 subteams**; leading CHRC 2027 humanoid hand and AEAC 2027 systems work | Systems engineering, ROS 2, KiCad |
-| **Turbo Avenger, Team 221** | Team Cornerstone Design project: dual-MCU actuator timing and state-machine control for autonomous payload delivery, ±5 cm at 3 m across 3/3 deliveries within a $328 budget | C++, Arduino, ESP32, PWM |
+**Robotics Engineer, MobiBot Technologies** (Sep 2026 to present)
+ROS 2 wheelchair autonomy, perception, tracking, intention prediction, reduce-only governor. 20% lower 3-second forecast error, 95 tests, simulation.
+
+**Research Assistant, UWindsor AIRC**
+Wheelchair platform, VEVOR chassis, Jetson Orin Nano and Raspberry Pi 5. Localization, obstacle avoidance, Gazebo before physical tests.
+
+**Electrical Hardware Designer, UWindsor Rover Team**
+Power and PCB work, **20+ worst-case LTspice simulations**, soldering workshops.
+
+**Co-Founder and VP, Lancer Autonomous Robotics Club**
+**84 members, 5 subteams.** CHRC 2027 humanoid hand and AEAC 2027 systems.
+
+**Turbo Avenger, Team 221**
+Team project, dual-MCU actuator timing, ±5 cm at 3 m, 3/3 deliveries, $328 budget.
 
 ## Technical toolbox
 
-| Area | Tools and methods |
-|---|---|
-| Controls and robotics | ROS 2 Humble, Gazebo, RViz, Nav2, LiDAR clustering and tracking, Kalman filtering, pure pursuit, PyTorch, MATLAB |
-| Embedded and communications | C, C++, Python, ESP32, Arduino, FreeRTOS, CAN 2.0, python-can, SPI, I2C, UART, PWM, watchdogs, fault latching |
-| Electrical and power | Altium Designer, KiCad, LTspice, buck and LDO design, Gerber X2, ERC/DRC, oscilloscope, soldering and rework |
-| Verification and software | pytest, Node test harnesses, GitHub Actions CI with coverage gates, Docker, Linux, deterministic simulation, bootstrap confidence intervals |
+- **Controls / robotics:** ROS 2 Humble, Gazebo, RViz, Nav2, LiDAR tracking, Kalman filtering, pure pursuit, PyTorch, MATLAB
+- **Embedded:** C, C++, Python, ESP32, Arduino, FreeRTOS, CAN 2.0, SPI, I2C, UART, PWM, watchdogs
+- **Electrical / power:** Altium, KiCad, LTspice, buck and LDO design, Gerber X2, ERC/DRC, oscilloscope, soldering
+- **Verification:** pytest, Node tests, GitHub Actions CI, coverage gates, Docker, Linux, bootstrap confidence intervals
 
 ## Contact
 
@@ -135,4 +174,4 @@ Seeking a **four-month Summer 2027 co-op (May to August)** in electrical enginee
 
 ---
 
-<p align="center"><sub>Adam El Hajj · BASc Honours Electrical Engineering Co-op · University of Windsor · Class of 2029</sub></p>
+Adam El Hajj · BASc Honours Electrical Engineering Co-op · University of Windsor · Class of 2029
