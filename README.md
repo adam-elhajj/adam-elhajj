@@ -70,14 +70,14 @@
 High-level perception and planning stay separate from deterministic embedded enforcement. The learned predictor never owns the stop path.
 
 ```mermaid
-flowchart TD
-    S["2D LiDAR at 0.73 m + camera"] --> E["Jetson Orin Nano / Raspberry Pi 5<br/>ROS 2 Humble<br/>clustering, tracking, Nav2"]
-    E --> P["Trajectory prediction<br/>advisory only"]
-    P --> G["Reduce-only speed governor<br/>can lower speed, never raise it"]
-    G --> M["ESP32 + FreeRTOS<br/>watchdog and motor control"]
-    S --> H["Independent hardware<br/>LiDAR stop override"]
+flowchart LR
+    S["2D LiDAR 0.73 m<br/>+ camera"] --> E["Jetson / Pi 5<br/>ROS 2 Humble<br/>tracking, Nav2"]
+    E --> P["Trajectory<br/>prediction<br/>advisory only"]
+    P --> G["Reduce-only<br/>governor"]
+    G --> M["ESP32 + FreeRTOS<br/>watchdog, motors"]
+    S --> H["Hardware LiDAR<br/>stop override"]
     H --> M
-    M --> A["Motor / actuator interface"]
+    M --> A["Motor<br/>interface"]
 
     classDef sensor fill:#F4F4F5,stroke:#71717A,color:#111111;
     classDef compute fill:#EFF6FF,stroke:#1D4ED8,color:#111111;
