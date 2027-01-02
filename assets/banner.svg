@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="320" viewBox="0 0 1600 320" role="img" aria-labelledby="t d">
+<title id="t">Adam El Hajj, Electrical Engineering Co-op, University of Windsor</title>
+<desc id="d">Controls, robotics and power hardware. Engineering banner with a light technical grid and circuit traces.</desc>
+<defs>
+  <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1.3" fill="#D4D4D8"/>
+  </pattern>
+</defs>
+<rect width="1600" height="320" fill="#FAFAFA"/>
+<rect width="1600" height="320" fill="url(#g)"/>
+<rect x="0" y="0" width="1600" height="6" fill="#1D4ED8"/>
+<g fill="none" stroke="#1D4ED8" stroke-width="1.5" opacity="0.55">
+  <path d="M1010 56h120v54h100V56h180"/>
+  <path d="M1010 264h150v-48h100v48h150"/>
+  <path d="M1225 110v45h-65v61"/>
+  <rect x="1190" y="145" width="180" height="54" rx="3"/>
+  <path d="M1217 172h38m-19-18v36m53-18h42"/>
+  <circle cx="1010" cy="56" r="4" fill="#1D4ED8"/><circle cx="1410" cy="56" r="4" fill="#1D4ED8"/>
+  <circle cx="1010" cy="264" r="4" fill="#1D4ED8"/><circle cx="1410" cy="264" r="4" fill="#1D4ED8"/>
+</g>
+<g font-family="Inter, Helvetica, Arial, sans-serif" fill="#111111">
+  <text x="92" y="75" font-size="16" letter-spacing="4" fill="#1D4ED8">ENGINEERING PROFILE / SUMMER 2027</text>
+  <text x="88" y="160" font-size="58" font-weight="700" letter-spacing="-1.8">Adam El Hajj</text>
+  <text x="92" y="207" font-size="23" fill="#27272A">Electrical Engineering (Co-op) · University of Windsor</text>
+  <text x="92" y="257" font-size="18" letter-spacing="2.4" fill="#52525B">CONTROLS  /  ROBOTICS  /  POWER HARDWARE</text>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717A">
+  <text x="92" y="294">SENSING · ESTIMATION · EMBEDDED CONTROL · VERIFICATION</text>
+  <text x="1495" y="294" text-anchor="end">AEH / 01</text>
+</g>
+</svg>
